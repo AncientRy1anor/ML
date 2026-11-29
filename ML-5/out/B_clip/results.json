@@ -1,0 +1,254 @@
+{
+ "info": {
+  "n": 527,
+  "p": 38,
+  "missing_total": 591,
+  "missing_share": 0.029511634874662938,
+  "missing_by_col": {
+   "Q-E": 18,
+   "ZN-E": 3,
+   "DBO-E": 23,
+   "DQO-E": 6,
+   "SS-E": 1,
+   "SSV-E": 11,
+   "SED-E": 25,
+   "DBO-P": 40,
+   "SSV-P": 11,
+   "SED-P": 24,
+   "DBO-D": 28,
+   "DQO-D": 9,
+   "SS-D": 2,
+   "SSV-D": 13,
+   "SED-D": 25,
+   "PH-S": 1,
+   "DBO-S": 23,
+   "DQO-S": 18,
+   "SS-S": 5,
+   "SSV-S": 17,
+   "SED-S": 28,
+   "COND-S": 1,
+   "RD-DBO-P": 62,
+   "RD-SS-P": 4,
+   "RD-SED-P": 27,
+   "RD-DBO-S": 40,
+   "RD-DQO-S": 26,
+   "RD-DBO-G": 36,
+   "RD-DQO-G": 25,
+   "RD-SS-G": 8,
+   "RD-SED-G": 31
+  },
+  "mode": "clip",
+  "n_outlier_rows_|z|>3_any": 100,
+  "n_outlier_rows_|z|>5_any": 32,
+  "scaled_mean_max_abs": 0.05447438660655995,
+  "scaled_std_range": [
+   0.3407825012629242,
+   1.0
+  ],
+  "pca_var_2": 0.3547226686742543,
+  "pca_n_90": 14,
+  "min_cluster_size_rule": 27,
+  "dbscan_relaxed": true,
+  "dbscan_valid_configs": 0
+ },
+ "best": {
+  "KMeans": {
+   "k": 2.0,
+   "inertia": 13064.001259226872,
+   "sil": 0.12468065468250614,
+   "ch": 84.35327163583327,
+   "db": 2.390623630334826,
+   "min_size": 263.0
+  },
+  "Agglomerative": {
+   "linkage": "complete",
+   "k": 2.0,
+   "min_size": 69.0,
+   "sil": 0.18364686051787055,
+   "ch": 44.41285779534492,
+   "db": 2.381864344084758
+  },
+  "DBSCAN": {
+   "eps": 5.5,
+   "min_samples": 3.0,
+   "n_clusters": 2.0,
+   "noise": 0.024667931688804556,
+   "min_size": 3.0,
+   "sil": 0.3418483239976664,
+   "ch": 9.322358578515063,
+   "db": 0.8808680934632104
+  },
+  "GMM": {
+   "cov": "diag",
+   "k": 2.0,
+   "bic": 45407.787242091916,
+   "min_size": 135.0,
+   "sil": 0.14184106482235614,
+   "ch": 33.516549646172976,
+   "db": 3.5920843032919074
+  }
+ },
+ "unconstrained": {
+  "KMeans": {
+   "k": 2.0,
+   "inertia": 13064.001259226872,
+   "sil": 0.12468065468250614,
+   "ch": 84.35327163583327,
+   "db": 2.390623630334826,
+   "min_size": 263.0
+  },
+  "Agglomerative": {
+   "linkage": "single",
+   "k": 2.0,
+   "min_size": 1.0,
+   "sil": 0.3789381562944609,
+   "ch": 4.002337034621674,
+   "db": 0.47766568732845927
+  }
+ },
+ "summary": [
+  {
+   "algorithm": "KMeans",
+   "n_clusters": 2,
+   "noise": 0.0,
+   "sizes": [
+    264,
+    263
+   ],
+   "sil": 0.12468065468250614,
+   "ch": 84.35327163583327,
+   "db": 2.390623630334826,
+   "valid": true
+  },
+  {
+   "algorithm": "Agglomerative",
+   "n_clusters": 2,
+   "noise": 0.0,
+   "sizes": [
+    69,
+    458
+   ],
+   "sil": 0.18364686051787055,
+   "ch": 44.41285779534492,
+   "db": 2.381864344084758,
+   "valid": true
+  },
+  {
+   "algorithm": "DBSCAN",
+   "n_clusters": 2,
+   "noise": 0.024667931688804556,
+   "sizes": [
+    511,
+    3
+   ],
+   "sil": 0.3418483239976664,
+   "ch": 9.322358578515063,
+   "db": 0.8808680934632104,
+   "valid": false
+  },
+  {
+   "algorithm": "GMM",
+   "n_clusters": 2,
+   "noise": 0.0,
+   "sizes": [
+    392,
+    135
+   ],
+   "sil": 0.14184106482235614,
+   "ch": 33.516549646172976,
+   "db": 3.5920843032919074,
+   "valid": true
+  }
+ ],
+ "ari": {
+  "KMeans": {
+   "KMeans": 1.0,
+   "Agglomerative": 0.034,
+   "DBSCAN": -0.0,
+   "GMM": 0.04
+  },
+  "Agglomerative": {
+   "KMeans": 0.034,
+   "Agglomerative": 1.0,
+   "DBSCAN": 0.06,
+   "GMM": 0.315
+  },
+  "DBSCAN": {
+   "KMeans": -0.0,
+   "Agglomerative": 0.06,
+   "DBSCAN": 1.0,
+   "GMM": 0.114
+  },
+  "GMM": {
+   "KMeans": 0.04,
+   "Agglomerative": 0.315,
+   "DBSCAN": 0.114,
+   "GMM": 1.0
+  }
+ },
+ "chars": {
+  "0": {
+   "high": {
+    "RD-SS-P": 0.83,
+    "Q-E": 0.66,
+    "SS-P": 0.56,
+    "SS-E": 0.54
+   },
+   "low": {
+    "SSV-E": -1.55,
+    "SSV-P": -1.48,
+    "SSV-D": -1.11,
+    "DQO-D": -1.07
+   }
+  },
+  "1": {
+   "high": {
+    "SSV-E": 0.24,
+    "SSV-P": 0.23,
+    "SSV-D": 0.18,
+    "DQO-D": 0.16
+   },
+   "low": {
+    "SS-P": -0.14,
+    "SS-E": -0.13,
+    "RD-SS-P": -0.12,
+    "Q-E": -0.1
+   }
+  }
+ },
+ "top": "Agglomerative",
+ "raw_vs_scaled": {
+  "2": {
+   "raw_sil_on_scaled": 0.05198183161066697,
+   "scaled_sil": 0.12468065468250614,
+   "ari": 0.008446164856089814
+  },
+  "3": {
+   "raw_sil_on_scaled": 0.014469902650092976,
+   "scaled_sil": 0.112084546462775,
+   "ari": -3.867910366719985e-05
+  },
+  "4": {
+   "raw_sil_on_scaled": 0.009252055371360571,
+   "scaled_sil": 0.10390225011846757,
+   "ari": 0.009304626203678616
+  }
+ },
+ "kdist_quantiles": {
+  "0.5": 3.900908533043094,
+  "0.9": 5.304808095048317,
+  "0.95": 5.866013219992497
+ },
+ "pca_cum": [
+  0.225,
+  0.355,
+  0.466,
+  0.558,
+  0.639,
+  0.703,
+  0.746,
+  0.779,
+  0.81,
+  0.836
+ ]
+}
