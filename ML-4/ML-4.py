@@ -10,8 +10,11 @@ from sklearn.metrics import accuracy_score, confusion_matrix, ConfusionMatrixDis
 from sklearn.exceptions import ConvergenceWarning
 warnings.filterwarnings("ignore", category=ConvergenceWarning)
 
-ROOT = r"C:\Users\apoll\PycharmProjects\ML-4\murphy"
-OUT = r"C:\Users\apoll\PycharmProjects\ML-4\out"
+HERE = os.path.dirname(os.path.abspath(__file__))
+ROOT = os.path.join(HERE, "murphy")  
+OUT = os.path.join(HERE, "out")       
+if not os.path.isdir(ROOT):
+    raise SystemExit(f"Не найдена папка с данными: {ROOT}. Положите папку 'murphy' рядом с ML-4.py")
 os.makedirs(OUT, exist_ok=True)
 LETTERS = list("ACDEFGHLPR")
 ROWS, COLS = 12, 8
